@@ -22,7 +22,8 @@ def load_entries() -> pd.DataFrame:
     df["year"] = df.year.astype(int)
     for c in ("language", "periodicity", "format", "province", "city_py"):
         df[c] = df[c].fillna("Unknown")
-    df["search_blob"] = (df[["title", "title_wg", "title_en", "title_zh", "title_py", "publisher_name",
+    df["periodical_name"] = df.periodical_name.fillna(df.title)
+    df["search_blob"] = (df[["periodical_name", "title", "title_wg", "title_en", "title_zh", "title_py", "publisher_name",
                              "address"]].fillna("").astype(str).agg(" ".join, axis=1).str.lower())
     df["notice_blob"] = df.notice.fillna("").str.lower()
     return df
@@ -144,8 +145,3 @@ def page_image(year: int, pdf_page) -> Path | None:
     p = PAGES / str(year) / f"p{int(pdf_page):03d}.jpg"
     return p if p.exists() else None
 
-
-def source_link(row) -> str | None:
-    if isinstance(row.get("source_url"), str):
-        return row["source_url"]
-    return None

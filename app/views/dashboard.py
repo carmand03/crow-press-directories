@@ -128,7 +128,7 @@ with tab_mat:
     m = df.dropna(subset=["page_x", "page_y"])
     c1, c2 = st.columns(2)
     fig = px.scatter(m, x="page_x", y="page_y", color="format", symbol=m.year.astype(str),
-                     hover_name="title", hover_data=["city_py", "year", "periodicity"],
+                     hover_name="periodical_name", hover_data=["city_py", "year", "periodicity"],
                      labels={"page_x": "Width (inches)", "page_y": "Height (inches)", "symbol": "Edition"},
                      title="Page dimensions", color_discrete_sequence=PALETTE, opacity=0.6)
     fig.update_layout(height=420, margin=dict(l=10, r=10, t=40, b=10))
@@ -151,8 +151,8 @@ with tab_circ:
     fig.update_layout(height=420, margin=dict(l=10, r=10, t=40, b=10))
     c1.plotly_chart(fig, width="stretch")
     top = (cdf.sort_values("circulation", ascending=False).drop_duplicates("periodical_id").head(20))
-    fig = px.bar(top, y="title", x="circulation", color="language", orientation="h",
-                 hover_data=["city_py", "year", "audited"], title="20 largest declared circulations",
+    fig = px.bar(top, y="periodical_name", x="circulation", color="language", orientation="h",
+                 hover_data=["city_py", "year", "audited", "title"], title="20 largest declared circulations",
                  color_discrete_sequence=PALETTE)
     fig.update_layout(height=520, yaxis=dict(autorange="reversed", title=""), margin=dict(l=10, r=10, t=40, b=10))
     c2.plotly_chart(fig, width="stretch")

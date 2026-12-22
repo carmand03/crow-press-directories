@@ -23,8 +23,8 @@
    gazetteer (`config/cities.csv`, with aliases and fuzzy matching); running page headers
    (`PEIPING, PINGHU`) are ignored. Every entry keeps its raw OCR block.
 3. **Harmonisation** (`03_harmonize.py`).
-   * 1931/1935: each curated row is linked to its OCR block (same PDF page ±1 – the IIIF canvas number
-     equals the PDF page – and fuzzy title match ≥ 70). Linked: 294/305 (1931), 572/605 (1935). The
+   * 1931/1935: each curated row is linked to its OCR block (same PDF page ±1 – the canvas number in the
+     original annotation ids equals the PDF page – and fuzzy title match ≥ 70). Linked: 294/305 (1931), 572/605 (1935). The
      block supplies the notice and fills empty addresses / founding years (flagged *inferred*).
    * 1937: the csv rows and the OCR blocks are both in document order, so they are aligned with a
      global sequence alignment (Needleman–Wunsch on title similarity). csv values are kept; the OCR
@@ -53,6 +53,12 @@
    Herald* (both 字林報) or the Chinese and English *Tsingtao Times*. Result: 1,137 periodicals; 634
    appear in at least two editions, 163 in all four. All decisions are in
    `data/processed/link_candidates.csv`; corrections go to `config/manual_links.csv`.
+4b. **Corrections and canonical names** (`04b_corrections_names.py`). Language is harmonised from the
+   curated editions within each linked periodical; manual corrections (`config/corrections.csv`) are
+   then applied and win over everything. Each periodical receives a canonical name (romanisation of
+   the curated 1931 transcription, else the 1935 title, else the latest OCR title, cleaned of OCR
+   debris and put in title case; plus the most frequent Chinese title), overridable in
+   `config/periodical_names.csv`.
 5. **Page images** (`05_render_pages.py`): grey JPEG, 1000 px high, for the in-app viewer.
 6. **Title words** (`06_title_tokens.py`): forward maximum matching on the Chinese titles with
    `config/title_lexicon.csv` (seeded from the word categories of the *Chinese PressScape* app:

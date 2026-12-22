@@ -21,7 +21,7 @@ It is a **Streamlit** app (free hosting on Streamlit Community Cloud) backed by 
 - **Titles**: the full table with keyword search and **faceted filters** (each sidebar option shows
   how many entries it would return given the other filters), column picker, CSV export.
 - **Periodical in context**: one periodical across the four editions, with the **original page
-  image**, the IIIF/Mirador annotation (1931, 1935), the OCR block, the publisher's notice and
+  image**, the OCR block, the publisher's notice and
   the advertisement pages that promote it.
 - **Title network**: words in Chinese titles linked by co-occurrence, coloured by lexical category
   or Louvain community (an update of the *Chinese PressScape* Shiny app).
@@ -91,6 +91,31 @@ re-OCR or re-render pages. Expected file names:
 To improve the data, edit the files in `config/` (or the tables in `data/raw/`) and rerun the
 pipeline: every derived file is regenerated.
 
+## Making corrections
+
+Never edit `data/processed/*.csv` by hand: they are rebuilt by the pipeline. Instead, record the
+correction in one of the `config/` files, rerun the pipeline, check, commit and push.
+
+| to fix… | edit | example |
+|---|---|---|
+| a field of one entry or of a whole periodical (language, periodicity, circulation, Chinese title, city…) | `config/corrections.csv` | `1931-0076,periodical,language,Chinese,Li Pa Lao,"note"` |
+| the name shown for a periodical (charts, tables, selector) | `config/periodical_names.csv` | `1931-0259,Shun Pao,申報,Shun Pao,` |
+| two entries wrongly linked / not linked | `config/manual_links.csv` | `1937-0404,P0256` |
+| a city's spelling, province or coordinates | `config/cities.csv` | |
+| title words / categories of the network | `config/title_lexicon.csv` | |
+
+`target` is the `entry_id` shown in the *Titles* and *Periodical in context* pages; with
+`scope = periodical` the correction applies to every edition of that periodical. Prefer the id of a
+1931 or 1935 entry (curated rows keep their ids; OCR-based ids can shift if the parser changes).
+`check_title` is a safety net: if that text is no longer in the target's titles, the correction is
+skipped with a warning instead of hitting the wrong row.
+
+```bash
+python pipeline/run_all.py        # ~30 s with the cached OCR
+streamlit run app/streamlit_app.py
+git add config data && git commit -m "Corrections: ..." && git push
+```
+
 ## Deploy for free (GitHub + Streamlit Community Cloud)
 
 1. Create a GitHub repository and push this folder:
@@ -114,10 +139,8 @@ language/periodicity section → title in capitals → labelled fields). To adap
 `data/raw/pdf/`, add it to `SOURCES` in `01_extract_text.py`, extend the vocabularies at the top of
 `02_parse_entries.py` (section names, field labels) and the gazetteer in `config/cities.csv`.
 
-## Credits 
+## Credits and licence
 
-Developed within [**ENP-China**](https://www.enpchina.eu/) (Elites, Networks and Power in modern China), an ERC-funded research
-project (Grant Agreement 788476), led by Christian Henriot and hosted at Aix-Marseille University from 2018 to 2024. The previous version of this interface, [The Chinese PressScape](https://analytics.huma-num.fr/enpchina/ChinesePressScape2/) (R Shiny), developed by Nora Van Den Bosch, is hosted on Huma-Num. 
-
-## Licence
-Code: MIT licence (see`LICENSE`). Data: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
+Developed within **ENP-China** (Elites, Networks and Power in modern China), ERC-funded research
+programme. See *About* in the app and complete the acknowledgements there. Code: MIT licence (see
+`LICENSE`). Data: please choose and state a licence (e.g. CC BY 4.0) in `LICENSE-DATA`.

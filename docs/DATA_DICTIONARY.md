@@ -24,10 +24,10 @@
 | address | address from "Published at …" |
 | subscription | subscription text (when printed) |
 | notice, notice_type | publisher's notice / self-description (OCR); `labelled` or `unlabelled` |
-| pdf_page | page in the PDF (= IIIF canvas number for 1931/35) |
-| source_url | IIIF / Mirador annotation (1931, 1935) |
+| pdf_page | page in the PDF (1931/35: taken from the canvas number of the original IIIF annotation) |
 | ocr_id, raw_block | linked OCR block id and text |
 | inferred | fields filled by rule or model (language, periodicity, format, address from OCR, est. year from OCR) |
+| periodical_name, name_rom, name_zh | canonical name of the linked periodical (e.g. *Shun Pao 申報*) |
 | periodical_id | cluster id of the same periodical across editions (`P0001`…) |
 | qa_flags | warnings: OCR-only, possible OCR noise, implausible circulation, inferred … |
 

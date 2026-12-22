@@ -92,9 +92,20 @@ def main():
                     if fuzz.ratio(x.k_zh, y.k_zh) < 60:
                         continue
                     score -= 10
+                # same Chinese name but different language and dissimilar romanisation:
+                # Chinese and foreign-language editions of one house (大美晚報 = Ta Mei Wan Pao /
+                # Shanghai Evening Post) are distinct periodicals
+                if rule == "A_zh_identical" and rs < 70 and x.language != y.language \
+                        and "Unknown" not in (x.language, y.language):
+                    continue
                 if pd.notna(x.year_est) and pd.notna(y.year_est):
                     d = abs(x.year_est - y.year_est)
-                    score += 5 if d <= 1 else (-25 if d > 2 else 0)
+                    # OCR often misreads one digit (1893 -> 1833): milder malus when the
+                    # Chinese title is identical
+                    score += 5 if d <= 1 else (0 if d <= 2 else (-10 if rule == "A_zh_identical" else -25))
+                if isinstance(x.address, str) and isinstance(y.address, str) and \
+                        fuzz.token_set_ratio(x.address, y.address) >= 85:
+                    score += 10
                 if score >= 85:
                     pairs.append((score, rule, x.Index, y.Index))
     pairs.sort(key=lambda t: -t[0])

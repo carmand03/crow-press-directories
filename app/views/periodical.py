@@ -9,7 +9,7 @@ df = sidebar_filters(all_e)
 
 # choose among periodicals of the filtered set
 per = (df.sort_values("year", ascending=False).drop_duplicates("periodical_id")
-       .assign(label=lambda d: d.title.fillna("?") + "  " + d.title_zh.fillna("") + "  — " + d.city_py
+       .assign(label=lambda d: d.periodical_name.fillna("?") + "  — " + d.city_py
                + "  [" + d.periodical_id + "]")
        .sort_values("label"))
 if per.empty:
@@ -28,7 +28,7 @@ st.session_state["sel_periodical"] = pid
 
 rows = all_e[all_e.periodical_id == pid].sort_values("year")
 head = rows.iloc[-1]
-st.subheader(f"{head.title}  {head.title_zh if isinstance(head.title_zh, str) else ''}")
+st.subheader(head.periodical_name)
 st.markdown(f"**{head.city_py}** ({head.province}) · {head.language} · {head.periodicity} · "
             f"listed in **{', '.join(map(str, rows.year.unique()))}**")
 
@@ -97,5 +97,5 @@ if len(ads):
                 c1.image(str(img), width="stretch")
             c2.markdown("*OCR text*")
             c2.text(a.text)
-st.caption("Something wrong with this grouping? Add a line `entry_id,periodical_id` to "
-           "`config/manual_links.csv` and rerun the pipeline.")
+st.caption("Something wrong? Fields: `config/corrections.csv` · name: `config/periodical_names.csv` · "
+           "grouping: `config/manual_links.csv` (use the entry_id shown above), then rerun the pipeline.")

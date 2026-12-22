@@ -83,7 +83,7 @@ nb = pd.DataFrame([(m, G[word][m]["weight"], group[m]) for m in G[word]], column
 c1, c2 = st.columns([1, 2])
 c1.dataframe(nb, hide_index=True, width="stretch", height=360)
 ids = tok[tok.token == word].entry_id
-c2.dataframe(ent[ent.entry_id.isin(ids)][["title_zh", "title", "title_en", "city_py", "year", "periodicity"]],
+c2.dataframe(ent[ent.entry_id.isin(ids)][["periodical_name", "title_en", "city_py", "year", "periodicity"]],
              hide_index=True, width="stretch", height=360)
 
 edges = nx.to_pandas_edgelist(G).rename(columns={"source": "from", "target": "to"})

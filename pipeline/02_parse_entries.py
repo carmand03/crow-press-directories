@@ -108,6 +108,10 @@ def upper_ratio(s: str) -> float:
 
 
 def section_of(line: str):
+    # a real section header never carries a bracketed name or Chinese characters;
+    # this keeps out titles such as "ENGLISH WEEKLY (英語週報)", a Chinese weekly
+    if re.search(r"[\(\)（）]", line) or RE_CJK.search(line):
+        return None
     s = re.sub(r"[^A-Z\- ]", "", line.upper()).strip()
     if not s or len(s) > 60:
         return None
@@ -218,7 +222,9 @@ def parse_pages(text: str):
 
 def split_title(lines: list[str]):
     raw = " ".join(l.strip() for l in lines)
-    name = re.split(r"[\(（]", raw)[0].strip(" ,.-")
+    name = re.split(r"[\(（]", raw)[0]
+    name = re.sub(r"[\u3400-\u9fff\)）\]\[」「]+", " ", name)      # stray CJK / brackets from OCR
+    name = re.sub(r"\s+", " ", name).strip(" ,.-")
     paren = re.findall(r"[\(（]([^\)）]*)[\)）]?", raw)
     zh = next((p.strip() for p in paren if len(RE_CJK.findall(p)) >= 1), None)
     en = next((p.strip() for p in paren if re.search(r"[A-Za-z]{3}", p) and not RE_CJK.search(p)), None)
