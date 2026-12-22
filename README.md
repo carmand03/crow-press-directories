@@ -139,11 +139,11 @@ language/periodicity section → title in capitals → labelled fields). To adap
 `data/raw/pdf/`, add it to `SOURCES` in `01_extract_text.py`, extend the vocabularies at the top of
 `02_parse_entries.py` (section names, field labels) and the gazetteer in `config/cities.csv`.
 
-## Credits and licence
-
-This project was developed within ENP-China (Elites, Networks and Power in modern China), a research programme funded by the European Research Council (ERC) under the European Union's Horizon 2020 research and innovation programme (Grant Agreement No. 788476), led by Christian Henriot and hosted at Aix-Marseille University from 2018 to 2024. The 1937 scan comes from the Charles W. Wason Collection on China and the Chinese (Cornell University Library). PDF copies of the four directories are available on MADSpace. IIIF images will be made available on the Huma-Num server. The previous version of this interface, The Chinese PressScape (R Shiny), developed by Nora Van Den Bosch, is hosted on Huma-Num.
+## Credits
 
 This project was developed within [**ENP-China**](https://www.enpchina.eu/) (Elites, Networks and Power in modern China), a research programme funded by the European Research Council (ERC) under the European Union's Horizon 2020 research and innovation programme (Grant Agreement No. 788476), led by Christian Henriot and hosted at Aix-Marseille University from 2018 to 2024. The 1937 scan comes from the Charles W. Wason Collection on China and the Chinese (Cornell University Library). PDF copies of the four directories are available on [MADSpace](https://madspace.org/). IIIF images will be made available on the Huma-Num server. The previous version of this interface, [The Chinese PressScape](https://analytics.huma-num.fr/enpchina/ChinesePressScape2/) (R Shiny), was developed by Nora Van Den Bosch and is hosted on Huma-Num.
 
-Code: MIT licence (see
-`LICENSE`). Data: please choose and state a licence (e.g. CC BY 4.0) in `LICENSE-DATA`.
+## Licence 
+
+Code: MIT licence (see `LICENSE`). 
+Data: CC BY-NC-SA 4.0 - Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International 
