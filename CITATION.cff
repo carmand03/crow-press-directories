@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this dataset or app, please cite it as below."
+title: "The Chinese Newscape"
+subtitle: "An interactive edition of Crow's Newspaper Directories of China, 1931-1937"
+version: "1.0"
+date-released: 2026-12-17
+authors:
+  - family-names: "Armand"
+    given-names: "Cécile"
+    affiliation: "CNRS, Institut d'Asie Orientale, UMR 5062"
+repository-code: "https://github.com/carmand03/crow-press-directories"
+keywords: [Chinese press, Republican China, newspaper directory, Carl Crow, natural language processing, digital humanities]
+license: MIT

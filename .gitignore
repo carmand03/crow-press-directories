@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# large scans: keep them out of git (OCR cache in data/interim/ocr is enough to rebuild)
+data/raw/pdf/CrowDirectory_1931.pdf
+data/raw/pdf/CrowDirectory_1935.pdf
+data/raw/tiff/

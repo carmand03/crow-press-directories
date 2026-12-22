@@ -1,0 +1,115 @@
+es
+
+NEWSPAPER
+
+DIRECT OR Y
+
+OF CHIN A
+
+NAGANO
+SHINANO MAINICHI
+
+Japanese language morning and evening.
+
+OSAKA
+OSAKA MAINICHI
+
+Japanese language morning and evening.
+
+OSAKA MAINICHI
+English language morning daily.
+
+OSAKA ASAHI SHIMBUN
+Japanese language daily.
+
+TAISHO NICHI NICHI
+Japanese language daily.
+
+OSAKA JIjI SHIMPO
+
+Japanese language morning and evening.
+
+TAIHOKU
+TAIWAN NICHI NICHI
+
+Japanese language morning and evening.
+
+TOKYO
+CHUGAI SHOGYO SHIMPO
+
+Japanese language morning and evening.
+
+THE TOKYO ASAHI SHIMBUN
+
+Japanese language morning and evening.
+
+HOCHI SHIMBUN
+
+Japanese language morning and evening.
+
+JAPAN ADVERTISER
+English language morning daily.
+
+JAPAN TIMES AND MAIL
+English language daily.
+
+JIJI SHIMPO
+
+Japanese language morning and evening.
+
+KOKUMIN SHIMBUN
+
+Japanese language morning and evening.
+
+KWAMPO
+Japanese language daily.
+
+MIYAKO SHIMBUN
+Japanese language daily.
+
+TOKYO NICHI NICHI
+Japanese language morning and evening.
+
+YOROZU CHOHO
+Japanese language daily.
+
+YOMIURI SHIMBUN
+Japanese language daily.
+
+SHUFU-NO-TOMO
+Japanese language monthly.
+
+FUJO-KAI
+Japanese language monthly.
+
+FUJIN KURADU
+Japanese language monthly.
+
+FUJIN SEKAI
+Japanese language monthly.
+
+FUJIN KORON
+Japanese language monthly.
+
+FUJIN CAHO
+Japanese language monthly.
+
+YOKOHAMA
+
+YOKOHAMA BOEKI SHIMPO
+Japanese language daily.
+
+YOKOHAMA MAINICHI SHIMBUN
+Japanese language daily.
+
+FRENCH INDO-CHINA
+
+HANOI
+
+L’AVENIR DU TONKIN
+French language morning daily.
+
+_—————
+
+47
+

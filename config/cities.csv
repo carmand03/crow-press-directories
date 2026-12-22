@@ -1,0 +1,145 @@
+City_source,Province,City_Py,City_zh,lat,lon,aliases,note
+Anking,Anhui,Anqing,安慶,30.53,117.05,,
+Chaohsien,Anhui,Chaoxian,巢縣,31.6,117.87,,
+Hofei,Anhui,Hefei,合肥,31.82,117.23,Hofel,
+Hohsien,Anhui,Hexian,和縣,31.72,118.36,,Index gives 賀縣 (a Guangxi county); in Anhui this is probably 和縣 — check
+Soochow,Anhui,Suzhou,宿州,33.64,116.98,,"宿州 Suzhou (Anhui); same romanisation as Suzhou, Jiangsu"
+Wuhu,Anhui,Wuhu,蕪湖,31.35,118.38,,
+Hsuanchen,Anhui,Xuancheng,宣城,30.95,118.76,Hsuan Chen|Hsuancheng|Ningkuo,
+Foochow,Fujian,Fuzhou,福州,26.08,119.3,,
+Nanping,Fujian,Nanping,南平,26.64,118.17,,
+Chuangchow,Fujian,Quanzhou,泉州,24.87,118.68,Chuanchow|Tsuanchow,
+Amoy,Fujian,Xiamen,廈門,24.48,118.09,,
+Changchow,Fujian,Zhangzhou,漳州,24.51,117.65,,
+Lanchow,Gansu,Lanzhou,蘭州,36.06,103.83,,
+Fatshan,Guangdong,Foshan,佛山,23.02,113.12,,
+Canton,Guangdong,Guangzhou,廣州,23.13,113.26,,
+Hueichow,Guangdong,Huizhou,惠州,23.11,114.42,Waichow,
+Koongmon,Guangdong,Jiangmen,江門,22.58,113.08,Kongmoon|Kiangmoon,
+Kaiping,Guangdong,Kaiping,開平,22.38,112.7,,
+Tsingyuan,Guangdong,Qingyuan,清遠,23.7,113.03,,
+Swatow,Guangdong,Shantou,山頭,23.35,116.68,,
+Taisan,Guangdong,Taishan,台山,22.25,112.79,Toishan|Taishan,
+Hsingning,Guangdong,Xingning,興寧,24.15,115.73,,
+Liuchow,Guangxi,Liuzhou,柳州,24.33,109.41,,
+Nanning,Guangxi,Nanning,南寧,22.82,108.32,,
+Wuchow,Guangxi,Wuzhou,梧州,23.48,111.28,,
+Kweiyang,Guizhou,Guiyang,貴陽,26.65,106.63,,
+Haikow,Hainan,Haikou,海口,20.04,110.32,Hoihow,
+Peking,Hebei,Beijing,北京,39.9,116.4,Peiping,
+Shuni,Hebei,Shunyi,順義,40.13,116.65,Shunyi,
+Sunkiang,Jiangsu,Shunyi,松江,31.03,121.23,Sungkiang,Index maps Sunkiang to 順義 (Hebei); Sunkiang/Sungkiang is usually 松江 (Jiangsu) — check. Plotted at Songjiang
+Tongshan,Hebei,Tangshan,唐山,39.63,118.18,Tong San|Tangshan,
+Tientsin,Hebei,Tianjin,天津,39.13,117.2,,
+Harbin,Heilongjiang,Harbin,哈爾濱,45.8,126.53,,
+Heiho,Heilongjiang,Heihe,黑河,50.25,127.49,,
+Wuchang,Hubei,Wuchang,武昌,30.55,114.31,,"Index puts 武昌 in Heilongjiang; the directories list Wuchang (Hupeh) with Hankow — plotted at Wuchang, Wuhan"
+Kaifeng,Henan,Kaifeng,開封,34.8,114.31,,
+Loyang,Henan,Luoyang,洛陽,34.62,112.45,,
+Chengchow,Henan,Zhengzhou,鄭州,34.75,113.62,Chenchow,
+Hongkong,Hongkong,Hong Kong,香港,22.28,114.16,Hong Kong,
+Shasi,Hubei,Shashi,沙市,30.32,112.24,,
+Hankow,Hubei,Wuhan,武漢,30.58,114.28,,
+Shangyang,Hubei,Xiangyang,襄陽,32.01,112.12,Siangyang,
+Ichang,Hubei,Yichang,宜昌,30.69,111.29,,
+Changteh,Hunan,Changde,常徳,29.03,111.69,,
+Changsha,Hunan,Changsha,長沙,28.23,112.94,,
+Hengyang,Hunan,Hengyang,衡陽,26.89,112.57,,
+Lining,Hunan,Liling,醴陵,27.65,113.5,Liling,
+Siangtan,Hunan,Xiangtan,湘潭,27.83,112.94,,
+Tzeshing,Hunan,Zixing,資興,25.97,113.24,,
+Paotow,Inner Mongolia,Baotou,包頭,40.65,109.84,,
+Kueisui,Inner Mongolia,Guisui,歸綏,40.82,111.65,Kweisui,
+Changshu,Jiangsu,Changshu,常熟,31.65,120.75,,
+Changchow,Jiangsu,Changzhou,常州,31.81,119.97,,
+Tanyang,Jiangsu,Danyang,丹陽,32.0,119.58,,
+Fowning,Jiangsu,Funing,阜甯,33.76,119.8,,
+Kaoyu,Jiangsu,Gaoyou,高郵,32.78,119.45,,
+Haimen,Jiangsu,Haimen,海門,31.87,121.18,,
+Kiangyin,Jiangsu,Jiangyin,江陰,31.92,120.28,Kiangying,
+Kunshan,Jiangsu,Kunshan,昆山,31.38,120.98,,
+Nanking,Jiangsu,Nanjing,南京,32.06,118.8,,
+Nantungchow,Jiangsu,Nantongzhou,南通州,32.01,120.86,Nantung,
+Pengpu,Anhui,Bengbu,蚌埠,32.92,117.39,Bengbu,Index gives 彭浦 (Shanghai); Pengpu in the directories is 蚌埠 Bengbu (Anhui) — plotted at Bengbu
+Tsingkiangpu,Jiangsu,Qingjiangpu,清江浦,33.6,119.02,,
+Jukao,Jiangsu,Rugao,如皋,32.39,120.57,,
+Shanghai,Jiangsu,Shanghai,上海,31.23,121.47,,
+Szeyang,Jiangsu,Siyang,泗陽,33.72,118.7,,
+Soochow,Jiangsu,Suzhou,蘇州,31.3,120.62,,
+Taitsong,Jiangsu,Taicang,太倉,31.45,121.1,Taitsang,
+Wukiang,Jiangsu,Wujiang,吳江,31.16,120.64,,
+Wusih,Jiangsu,Wuxi,無錫,31.57,120.3,,
+Hsinghua,Jiangsu,Xinghua,興化,32.94,119.83,,
+Hsuchow,Jiangsu,Xuzhou,徐州,34.26,117.18,,
+Yengcheng,Jiangsu,Yancheng,鹽城,33.35,120.16,Yencheng,Index gives 岩城; Yancheng is 鹽城
+Yangchow,Jiangsu,Yangzhou,揚州,32.39,119.42,,
+Chinkiang,Jiangsu,Zhenjiang,鎮江,32.19,119.45,,
+Kanchow,Jiangxi,Ganzhou,贛州,25.83,114.93,,Index gives 甘州; Ganzhou (Jiangxi) is 贛州
+Kiukiang,Jiangxi,Jiujiang,九江,29.71,115.99,,
+Nanchang,Jiangxi,Nanchang,南昌,28.68,115.86,,
+Changchun,Jilin,Changchun,長春,43.88,125.32,,
+Kirin,Jilin,Jilin,吉林,43.84,126.55,,
+Dairen,Liaoning,Dalian,大連,38.91,121.6,Dalny,
+Yingkow,Liaoning,Yingkou,營口,40.67,122.24,Newchwang,
+Sianfu,Shaanxi,Xi'an,西安,34.26,108.94,Sian,
+Tsinanfu,Shandong,Jinan,濟南,36.65,117.0,Tsinan,
+Tsingtao,Shandong,Qingdao,青島,36.07,120.38,,
+Chefoo,Shandong,Zhifu,芝罘,37.54,121.39,,
+Taiyuanfu,Shanxi,Taiyuan,太原,37.87,112.55,Taiyuan,
+Chengtu,Sichuan,Chengdu,成都,30.66,104.07,,
+Chungking,Sichuan,Chongqing,重慶,29.56,106.55,,
+Hochuen,Sichuan,Hechuan,合川,29.97,106.28,,
+Suining,Sichuan,Suining,遂寧,30.53,105.59,,
+Wanhsien,Sichuan,Wanxian,萬縣,30.81,108.39,,
+Yunnanfu,Yunnan,Kunming,昆明,25.04,102.71,,
+Fenghua,Zhejiang,Fenghua,奉化,29.66,121.41,Feng Hua,
+Hangchow,Zhejiang,Hangzhou,杭州,30.27,120.16,,
+Huchow,Zhejiang,Huzhou,湖州,30.87,120.09,,
+Kashing,Zhejiang,Jiaxing,嘉興,30.75,120.76,,
+Lanchi,Zhejiang,Lanxi,蘭溪,29.21,119.46,,
+Lishu,Zhejiang,Lishui,麗水,28.45,119.92,Lishui|Chuchow,
+Lungyu,Zhejiang,Longyou,龍游,29.03,119.17,,
+Ningpo,Zhejiang,Ningbo,寧波,29.87,121.55,,
+Ninghai,Zhejiang,Ninghai,寧海,29.29,121.43,,
+Pinghu,Zhejiang,Pinghu,平湖,30.7,121.02,,
+Shaoshing,Zhejiang,Shaoxing,紹興,30.0,120.58,,
+Chenghsien,Zhejiang,Shengxian,嵊縣,29.59,120.82,,
+Wenchow,Zhejiang,Wenzhou,溫州,28.0,120.67,,
+Yuyao,Zhejiang,Yuyao,余姚,30.04,121.15,,
+Chinghai,Zhejiang,Zhenhai,鎮海,29.95,121.72,,鎮海 Zhenhai
+Moukden,Liaoning,Shenyang,瀋陽,41.8,123.43,Mukden|Shengyang|Fengtien,Added (not in original index)
+Antung,Liaoning,Dandong,安東,40.12,124.38,,Added (not in original index)
+Macao,Macao,Macao,澳門,22.2,113.54,Macau,Added (not in original index)
+Tatung,Shanxi,Datong,大同,40.08,113.3,,Added (not in original index)
+Kinhwa,Zhejiang,Jinhua,金華,29.08,119.65,,Added (not in original index)
+Tsingkiang,Jiangsu,Jingjiang,靖江,32.01,120.27,,Added (not in original index)
+Shao San,Zhejiang,Xiaoshan,蕭山,30.17,120.26,Shaosan|Siaoshan,Added (not in original index)
+Taishien,Jiangsu,Taixian,泰縣,32.49,119.91,Taihsien,Added (not in original index)
+Wu Yueh,Hubei,Wuxue,武穴,29.85,115.56,Wuyueh|Wusueh,Added (not in original index)
+Kalgan,Hebei,Zhangjiakou,張家口,40.77,114.88,,Added (not in original index)
+Kweilin,Guangxi,Guilin,桂林,25.27,110.29,,Added (not in original index)
+Weihaiwei,Shandong,Weihai,威海衛,37.51,122.12,,Added (not in original index)
+Shihkiachwang,Hebei,Shijiazhuang,石家莊,38.04,114.51,,Added (not in original index)
+Paoting,Hebei,Baoding,保定,38.87,115.46,Paotingfu,Added (not in original index)
+Tunki,Anhui,Tunxi,屯溪,29.71,118.32,,Added (not in original index)
+Hweichow,Anhui,Huizhou,徽州,29.87,118.43,Huichow,Added (not in original index)
+Sungkiang,Jiangsu,Songjiang,松江,31.03,121.23,,Added (not in original index)
+Kweichow,Guizhou,Guiyang,貴陽,26.65,106.63,,Added (not in original index)
+Fenghsien,Jiangsu,Fengxian,奉賢,30.92,121.47,,Added (not in original index)
+Hwangyen,Zhejiang,Huangyan,黃巖,28.65,121.26,,Added (not in original index)
+Tsingpu,Jiangsu,Qingpu,青浦,31.15,121.12,,Added (not in original index)
+Tsungming,Jiangsu,Chongming,崇明,31.62,121.4,,Added (not in original index)
+Tsungteh,Zhejiang,Chongde,崇德,30.53,120.43,,Added (not in original index)
+Chaoan,Guangdong,Chao'an,潮安,23.66,116.62,,Added (not in original index)
+Haining,Zhejiang,Haining,海寧,30.53,120.69,,Added (not in original index)
+Haiyen,Zhejiang,Haiyan,海鹽,30.52,120.95,,Added (not in original index)
+Ihing,Jiangsu,Yixing,宜興,31.36,119.82,,Added (not in original index)
+Koukiu,Yunnan,Gejiu,個舊,23.36,103.15,,Added (not in original index)
+Liyang,Jiangsu,Liyang,溧陽,31.42,119.48,,Added (not in original index)
+Meihsien,Guangdong,Meixian,梅縣,24.29,116.12,,Added (not in original index)
+Nanwei,Jiangsu,Nanhui?,南匯?,31.05,121.76,,Identification uncertain — check Added (not in original index)
+Shangyu,Zhejiang,Shangyu,上虞,30.03,120.87,,Added (not in original index)
+Suiyuan,Inner Mongolia,Guisui,綏遠,40.82,111.65,,Provincial name used as city header (= Kueisui) Added (not in original index)
+Taiku,Shanxi,Taigu,太谷,37.42,112.55,,Added (not in original index)
+Tienshui,Gansu,Tianshui,天水,34.58,105.72,,Added (not in original index)
+Tungtai,Jiangsu,Dongtai,東台,32.85,120.31,,Added (not in original index)
