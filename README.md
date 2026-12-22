@@ -114,8 +114,10 @@ language/periodicity section → title in capitals → labelled fields). To adap
 `data/raw/pdf/`, add it to `SOURCES` in `01_extract_text.py`, extend the vocabularies at the top of
 `02_parse_entries.py` (section names, field labels) and the gazetteer in `config/cities.csv`.
 
-## Credits and licence
+## Credits 
 
-Developed within **ENP-China** (Elites, Networks and Power in modern China), ERC-funded research
-programme. See *About* in the app and complete the acknowledgements there. Code: MIT licence (see
-`LICENSE`). Data: please choose and state a licence (e.g. CC BY 4.0) in `LICENSE-DATA`.
+Developed within [**ENP-China**](https://www.enpchina.eu/) (Elites, Networks and Power in modern China), an ERC-funded research
+project (Grant Agreement 788476), led by Christian Henriot and hosted at Aix-Marseille University from 2018 to 2024. The previous version of this interface, [The Chinese PressScape](https://analytics.huma-num.fr/enpchina/ChinesePressScape2/) (R Shiny), developed by Nora Van Den Bosch, is hosted on Huma-Num. 
+
+## Licence
+Code: MIT licence (see`LICENSE`). Data: Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International.
