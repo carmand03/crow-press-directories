@@ -8,6 +8,7 @@ renders the page on the fly from data/raw/pdf/*.pdf when present.
 """
 from __future__ import annotations
 
+import shutil
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -40,8 +41,15 @@ def main(years):
     jobs = []
     for y in years:
         pdf = PDF / SOURCES[y]
+        done = list((OUT / str(y)).glob("p*.jpg"))
+        if done and not FORCE:
+            print(f"skip {y}: {len(done)} page images already present (use --force to redo)")
+            continue
         if not pdf.exists():
             print(f"skip {y}: {pdf} not found")
+            continue
+        if not (shutil.which("pdfinfo") and shutil.which("pdftoppm")):
+            print(f"skip {y}: poppler (pdfinfo/pdftoppm) not installed - e.g. `brew install poppler`")
             continue
         (OUT / str(y)).mkdir(parents=True, exist_ok=True)
         jobs += [(pdf, y, i) for i in range(1, npages(pdf) + 1)]
@@ -50,5 +58,7 @@ def main(years):
     print(f"rendered {len(jobs)} pages -> {OUT.relative_to(ROOT)}")
 
 
+FORCE = "--force" in sys.argv
+
 if __name__ == "__main__":
-    main([int(a) for a in sys.argv[1:]] or list(SOURCES))
+    main([int(a) for a in sys.argv[1:] if a.isdigit()] or list(SOURCES))

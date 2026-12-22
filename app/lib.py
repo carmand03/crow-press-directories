@@ -22,6 +22,8 @@ def load_entries() -> pd.DataFrame:
     df["year"] = df.year.astype(int)
     for c in ("language", "periodicity", "format", "province", "city_py"):
         df[c] = df[c].fillna("Unknown")
+    if "periodical_name" not in df:      # data built before step 04b existed
+        df["periodical_name"] = df.title
     df["periodical_name"] = df.periodical_name.fillna(df.title)
     df["search_blob"] = (df[["periodical_name", "title", "title_wg", "title_en", "title_zh", "title_py", "publisher_name",
                              "address"]].fillna("").astype(str).agg(" ".join, axis=1).str.lower())

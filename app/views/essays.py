@@ -4,7 +4,8 @@ from lib import load_csv
 
 st.title("Essays")
 st.markdown("Related essays published on the research blog "
-            "[*Advertising History*](https://advertisinghistory.hypotheses.org/) (Hypothèses / OpenEdition).")
+            "[*Advertising History*](https://advertisinghistory.hypotheses.org/) (Hypothèses / OpenEdition). "
+            "The list is kept in `config/essays.csv`: add a line to add an essay.")
 es = load_csv("essays.csv").sort_values("date")
 topics = sorted({t for ts in es.topics.dropna() for t in ts.split(";")})
 pick = st.multiselect("Topics", topics)
